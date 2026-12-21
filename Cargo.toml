@@ -1,0 +1,12 @@
+[workspace]
+members = [
+    "common/*",
+    "2024/*",
+]
+default-members = ["common/cli"]
+resolver = "3"
+
+[workspace.dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+pathfinding = "4.18.0"
